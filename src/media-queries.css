@@ -1,32 +1,28 @@
 @media (max-width: 600px) {
-    .hero {
-        padding: 2rem 2rem;
-    }
     .hero .logo {
-        width: 300px;
-        height: 300px;
+        width: 150px;
+        height: 150px;
     }
 
-    .hero h2 {
-        font-size: 2rem;
-        margin-top: -50px;
+    section {
+        padding: 5rem 1.5rem;
     }
 }
-
 
 @media (max-width: 540px) {
     header nav {
         display: none;
         position: absolute;
-        top: 70px;
+        top: 100%;
         left: 0;
         width: 100%;
-        background: rgba(15, 23, 42, 0.95);
+        background: rgba(10, 15, 31, 0.97);
+        backdrop-filter: blur(16px);
         flex-direction: column;
         align-items: center;
         padding: 1.5rem 0;
         gap: 1rem;
-        border-top: 1px solid #1e293b;
+        border-top: 1px solid var(--surface-border);
     }
 
     header nav.show {
@@ -37,15 +33,22 @@
         display: flex;
     }
 
-
     header nav a {
         font-size: 1rem;
+        margin-left: 0;
     }
 }
 
 @media (max-width: 330px) {
     .hero .logo {
-        width: 200px;
-        height: 200px;
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (pointer: coarse) {
+    .cursor-dot,
+    .cursor-ring {
+        display: none;
     }
 }

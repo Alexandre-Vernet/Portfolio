@@ -3,103 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio Freelance - Alexandre Vernet</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="media-queries.css">
+    <title>Alexandre Vernet - Développeur Full-Stack</title>
     <meta name="description"
-          content="Portfolio de Alexandre Vernet, développeur freelance spécialisé en applications web modernes, performantes et élégantes.">
+          content="Portfolio d'Alexandre Vernet, développeur Full-Stack : projets, compétences techniques (Angular, Spring Boot, Docker, PostgreSQL) et réalisations.">
     <meta name="keywords"
-          content="Alexandre Vernet, développeur freelance, portfolio, web, application, Angular, Java, Spring Boot, React">
+          content="Alexandre Vernet, développeur full-stack, portfolio, Angular, Spring Boot, Docker, PostgreSQL, Java, React">
     <meta name="author" content="Alexandre Vernet">
-    <meta property="og:title" content="Portfolio Freelance - Alexandre Vernet">
+    <meta property="og:title" content="Alexandre Vernet - Développeur Full-Stack">
     <meta property="og:description"
-          content="Découvrez mes projets et contactez-moi pour vos besoins en développement web et mobile.">
+          content="Découvrez mes projets et mes compétences techniques en développement web et mobile.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://alexandre-vernet.fr/">
-    <meta property="og:image" content="https://alexandre-vernet.fr/assets/Logo%20blanc%201200x630.png">
-    <link rel="icon" href="../assets/Logo%20noir.png" type="image/png">
+    <meta property="og:image" content="https://alexandre-vernet.fr/assets/logo-blanc-1200x630.png">
+    <link rel="icon" href="/assets/logo-noir.png" type="image/png">
 </head>
 <body>
+
+<!-- Preloader -->
+<div id="loader" aria-hidden="true">
+    <img class="loader-logo" src="/assets/logo-blanc.png" alt="">
+    <div class="loader-bar"><span id="loader-progress"></span></div>
+</div>
+
+<!-- Decorative layers (non interactive, hidden from a11y tree) -->
+<canvas id="webgl-bg" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
 <header>
     <h1>Alexandre Vernet</h1>
     <nav id="nav-menu">
-        <a href="#about" onclick="hideHamburger()">À propos</a>
-        <a href="#projects" onclick="hideHamburger()">Projets</a>
-        <a href="#contact" onclick="hideHamburger()">Contact</a>
+        <a href="#about" class="magnetic">À propos</a>
+        <a href="#skills" class="magnetic">Compétences</a>
+        <a href="#projects" class="magnetic">Projets</a>
+        <a href="#contact" class="magnetic">Contact</a>
     </nav>
 
-    <div class="hamburger" id="hamburger" onclick="hideHamburger()">
+    <div class="hamburger" id="hamburger">
         <span></span>
         <span></span>
         <span></span>
     </div>
 </header>
 
-
-<section class="hero">
-    <img class="logo" src="../assets/Logo%20blanc.png" alt="logo">
-    <h2>Développeur Freelance</h2>
-    <p>Je crée des applications modernes, performantes et élégantes pour le web et le mobile.</p>
-    <a href="#contact" class="btn">Travaillons ensemble 🚀</a>
-</section>
-
-<section id="about">
-    <h2>À propos</h2>
-    <p>
-        Développeur freelance passionné, j’aide les entreprises et startups à transformer leurs idées en produits
-        digitaux solides et évolutifs.
-        Je conçois des applications modernes, performantes et maintenables, tout en gardant un œil sur
-        l’expérience utilisateur et les bonnes pratiques.
-    </p>
-    <p>
-        J’interviens aussi bien sur la partie front-end que back-end, en privilégiant une approche pragmatique :
-        comprendre vos besoins réels, proposer des solutions efficaces, et garantir un suivi technique fiable sur le
-        long terme.
-    </p>
-</section>
-
-
-<section id="projects">
-    <h2>Projets récents</h2>
-    <div class="projects">
-        <div class="card">
-            <a href="https://superstore.alexandre-vernet.fr/" target="_blank">
-                <h3>Superstore</h3>
-                <p>Plateforme e-commerce complète avec gestion des produits, suivi des commandes, espace administrateur
-                    pour les stocks et promotions, et intégration du paiement en ligne.</p>
-            </a>
+<main>
+    <section class="hero">
+        <div class="hero-inner">
+            <img class="logo" src="/assets/logo-blanc.png" alt="logo" data-reveal>
+            <h2 data-split>Développeur Full-Stack</h2>
+            <p data-reveal>Je conçois des applications web et mobiles modernes, performantes et élégantes, du front-end au back-end.</p>
+            <a href="#projects" class="btn magnetic" data-reveal>Découvrir mes projets 🚀</a>
         </div>
-        <div class="card">
-            <a href="https://a-table.alexandre-vernet.fr/" target="_blank">
-                <h3>À Table !</h3>
-                <p>Application communautaire de cuisine permettant aux utilisateurs de publier, partager et découvrir
-                    des
-                    recettes.</p>
-            </a>
+        <div class="scroll-cue" aria-hidden="true">
+            <span></span>
         </div>
-        <div class="card">
-            <a href="https://my-workout.alexandre-vernet.fr/" target="_blank">
-                <h3>My-Workout</h3>
-                <p>Application mobile de suivi sportif : enregistrement des performances, analyse des progrès avec
-                    graphiques et historique détaillé des séances.</p>
-            </a>
-        </div>
-    </div>
-</section>
+    </section>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Envoyez-moi un message pour discuter de votre projet.</p>
-    <a href="mailto:avernet.dev@gmail.com" class="btn">Me contacter</a>
-</section>
+    <section id="about">
+        <h2 data-reveal>À propos</h2>
+        <p data-reveal>
+            Développeur passionné, je conçois des applications modernes, performantes et maintenables, en gardant
+            toujours un œil sur l’expérience utilisateur et les bonnes pratiques.
+        </p>
+        <p data-reveal>
+            J’interviens aussi bien sur la partie front-end que back-end, avec une approche pragmatique :
+            comprendre un besoin, concevoir une architecture solide, et livrer un code propre et évolutif sur le
+            long terme.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2 data-reveal>Compétences</h2>
+        <div class="skills">
+            <div class="card skill-card" data-tilt data-reveal style="--skill-color:#dd0031">
+                <span class="card-glow" aria-hidden="true"></span>
+                <div class="skill-icon">A</div>
+                <h3>Angular</h3>
+                <p>Applications web modernes, composants réactifs, architecture scalable.</p>
+            </div>
+            <div class="card skill-card" data-tilt data-reveal style="--skill-color:#6db33f">
+                <span class="card-glow" aria-hidden="true"></span>
+                <div class="skill-icon">S</div>
+                <h3>Spring Boot</h3>
+                <p>APIs REST robustes, sécurité, architecture back-end orientée services.</p>
+            </div>
+            <div class="card skill-card" data-tilt data-reveal style="--skill-color:#2496ed">
+                <span class="card-glow" aria-hidden="true"></span>
+                <div class="skill-icon">D</div>
+                <h3>Docker</h3>
+                <p>Conteneurisation, déploiements reproductibles, pipelines CI/CD.</p>
+            </div>
+            <div class="card skill-card" data-tilt data-reveal style="--skill-color:#336791">
+                <span class="card-glow" aria-hidden="true"></span>
+                <div class="skill-icon">P</div>
+                <h3>PostgreSQL</h3>
+                <p>Modélisation de données, requêtes optimisées, intégrité et performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 data-reveal>Projets récents</h2>
+        <div class="projects">
+            <div class="card" data-tilt data-reveal>
+                <a href="https://superstore.alexandre-vernet.fr/" target="_blank">
+                    <span class="card-glow" aria-hidden="true"></span>
+                    <h3>Superstore</h3>
+                    <p>Plateforme e-commerce complète avec gestion des produits, suivi des commandes, espace administrateur
+                        pour les stocks et promotions, et intégration du paiement en ligne.</p>
+                </a>
+            </div>
+            <div class="card" data-tilt data-reveal>
+                <a href="https://a-table.alexandre-vernet.fr/" target="_blank">
+                    <span class="card-glow" aria-hidden="true"></span>
+                    <h3>À Table !</h3>
+                    <p>Application communautaire de cuisine permettant aux utilisateurs de publier, partager et découvrir
+                        des
+                        recettes.</p>
+                </a>
+            </div>
+            <div class="card" data-tilt data-reveal>
+                <a href="https://my-workout.alexandre-vernet.fr/" target="_blank">
+                    <span class="card-glow" aria-hidden="true"></span>
+                    <h3>My-Workout</h3>
+                    <p>Application mobile de suivi sportif : enregistrement des performances, analyse des progrès avec
+                        graphiques et historique détaillé des séances.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 data-reveal>Contact</h2>
+        <p data-reveal>Une question ou une opportunité ? N'hésitez pas à me contacter.</p>
+        <a href="mailto:avernet.dev@gmail.com" class="btn magnetic" data-reveal>Me contacter</a>
+    </section>
+</main>
 
 <footer>
     <p>© <span id="current-year">2025</span> Alexandre Vernet - Tous droits réservés.</p>
     <p>
-        <a href="https://www.linkedin.com/in/alexandre-vernet-60b6831a3/" target="_blank">LinkedIn</a> ·
-        <a href="https://github.com/Alexandre-Vernet" target="_blank">GitHub</a>
+        <a class="magnetic" href="https://www.linkedin.com/in/alexandre-vernet-60b6831a3/" target="_blank">LinkedIn</a> ·
+        <a class="magnetic" href="https://github.com/Alexandre-Vernet" target="_blank">GitHub</a>
     </p>
 </footer>
-<script src="main.js"></script>
+
+<script type="module" src="/main.js"></script>
 </body>
 </html>

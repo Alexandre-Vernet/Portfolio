@@ -6,22 +6,22 @@
 </p>
 
 
-This repository contains the source code for my personal freelance portfolio, built with HTML, CSS, and vanilla JavaScript.
-It showcases my skills, projects, and professional experiences as a web developer.
+This repository contains the source code for my personal portfolio, showcasing my skills and projects as a
+full-stack developer.
 
 - ✨ Features
-- 📌 Presentation of my skills and professional background
+- 📌 Presentation of my technical skills (Angular, Spring Boot, Docker, PostgreSQL...)
 - 💼 Showcase of recent projects with clear descriptions
-- 📬 Contact form for direct inquiries
+- 🎨 Immersive 3D hero scene (Three.js) with scroll-driven animations (GSAP)
+- 📬 Direct contact link
 - 📱 Fully responsive design for desktops, tablets, and mobile devices
 - ⚡ SEO-friendly with proper meta tags and Open Graph support
-- 🌐 Optional smooth scroll and section animations for a modern feel
 
 
 🛠️ Technologies
 
-HTML / CSS / JavaScript – Lightweight, SEO-friendly frontend
+Vite, Three.js, GSAP, Lenis – Frontend tooling, 3D scene and animations
 
 Nginx – For serving static files
 
-Docker – For easy containerized deployment
+Docker – For easy containerized deployment (multi-stage build)
