@@ -10,7 +10,7 @@ env:
   DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
   SERVER_HOST: ${{ secrets.SERVER_HOST }}
   SERVER_USERNAME: ${{ secrets.SERVER_USERNAME }}
-  SERVER_PASSWORD: ${{ secrets.SERVER_PASSWORD }}
+  SERVER_KEY: ${{ secrets.SERVER_KEY }}
   SERVER_PORT: ${{ secrets.SERVER_PORT }}
 
 jobs:
@@ -48,15 +48,15 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
-      - name: executing remote ssh commands using password
+      - name: executing remote ssh commands using ssh key
         uses: appleboy/ssh-action@v1.1.0
         with:
           host: ${{ env.SERVER_HOST }}
           username: ${{ env.SERVER_USERNAME }}
-          password: ${{ env.SERVER_PASSWORD }}
+          key: ${{ env.SERVER_KEY }}
           port: ${{ env.SERVER_PORT }}
           script: |
             cd /home/debian/apps/${{ env.APP_NAME }}/
             docker compose pull
-            docker-compose up -d
+            docker compose up -d
             docker system prune -f
