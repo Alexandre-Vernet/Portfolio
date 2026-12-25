@@ -82,6 +82,31 @@ export function initAnimations({ reducedMotion } = {}) {
         );
     });
 
+    gsap.utils.toArray('.stat-number[data-count]').forEach((el) => {
+        const target = Number(el.dataset.count);
+        const suffix = el.dataset.suffix || '';
+
+        if (reducedMotion) {
+            el.textContent = target + suffix;
+            return;
+        }
+
+        const counter = { value: 0 };
+        gsap.to(counter, {
+            value: target,
+            duration: 1.6,
+            ease: 'power2.out',
+            scrollTrigger: {
+                trigger: el,
+                start: 'top 85%',
+                once: true
+            },
+            onUpdate: () => {
+                el.textContent = Math.round(counter.value) + suffix;
+            }
+        });
+    });
+
     const scrollCue = document.querySelector('.scroll-cue');
     if (scrollCue) {
         ScrollTrigger.create({
