@@ -56,7 +56,7 @@ jobs:
           password: ${{ env.SERVER_PASSWORD }}
           port: ${{ env.SERVER_PORT }}
           script: |
-            docker pull ${{ env.DOCKERHUB_USERNAME }}/${{ env.APP_NAME }}:app
-            docker system prune -f
             cd /home/debian/apps/${{ env.APP_NAME }}/
+            docker compose pull
             docker-compose up -d
+            docker system prune -f
